@@ -1,0 +1,25 @@
+# Expo (local tooling; not part of the API runtime)
+.expo/
+
+# Dependencies
+node_modules/
+
+# Environment (secrets — do not commit)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Runtime / uploads (adjust if you version specific folders)
+*.local
